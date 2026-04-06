@@ -1,0 +1,291 @@
+{
+  "student_id": "STU_007",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 52.23,
+  "overall_trend": "declining",
+  "focus_chapters": [
+    "Thermodynamics",
+    "Coordinate Geometry",
+    "Chemical Bonding",
+    "Physical Chemistry",
+    "Heat Transfer"
+  ],
+  "total_steps": 15,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Accuracy of 56.67% in Thermodynamics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Thermodynamics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Thermodynamics.",
+      "message_to_student": "Time to build a strong mental model of Thermodynamics. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Thermodynamics.",
+      "message_to_student": "Here's a focused easy assignment on Thermodynamics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "Accuracy of 0% in Coordinate Geometry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Coordinate Geometry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Coordinate Geometry.",
+      "message_to_student": "Time to build a strong mental model of Coordinate Geometry. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Coordinate Geometry.",
+      "message_to_student": "Here's a focused easy assignment on Coordinate Geometry \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "formula",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "Accuracy of 0% in Chemical Bonding indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Chemical Bonding formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 8,
+      "dost_type": "concept",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Chemical Bonding.",
+      "message_to_student": "Time to build a strong mental model of Chemical Bonding. Theory now saves time later."
+    },
+    {
+      "step": 9,
+      "dost_type": "practiceAssignment",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Chemical Bonding.",
+      "message_to_student": "Here's a focused easy assignment on Chemical Bonding \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 10,
+      "dost_type": "formula",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "Accuracy of 0% in Physical Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Physical Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 11,
+      "dost_type": "concept",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Physical Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Physical Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 12,
+      "dost_type": "practiceAssignment",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Physical Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Physical Chemistry \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 13,
+      "dost_type": "formula",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Accuracy of 51.7% in Heat Transfer indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Heat Transfer formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 14,
+      "dost_type": "concept",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Heat Transfer.",
+      "message_to_student": "Time to build a strong mental model of Heat Transfer. Theory now saves time later."
+    },
+    {
+      "step": 15,
+      "dost_type": "practiceAssignment",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Heat Transfer.",
+      "message_to_student": "Here's a focused easy assignment on Heat Transfer \u2014 no timer, just accuracy."
+    }
+  ]
+}

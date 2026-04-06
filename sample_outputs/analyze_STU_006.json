@@ -1,0 +1,101 @@
+{
+  "student_id": "STU_006",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 35.0,
+  "overall_avg_time_sec": 97.7,
+  "overall_trend": "declining",
+  "strengths": [
+    "Kinematics",
+    "Heat Transfer"
+  ],
+  "weaknesses": [
+    "Organic Chemistry",
+    "Physical Chemistry"
+  ],
+  "chapters_need_data": [
+    "Rotational Mechanics"
+  ],
+  "behavioral_flags": [
+    "high skip rate in: Organic Chemistry, Physical Chemistry"
+  ],
+  "chapter_breakdown": {
+    "Kinematics": {
+      "attempts": 3,
+      "avg_accuracy": 86.0,
+      "avg_time_per_q_sec": 101.3,
+      "skip_rate": 0.0133,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 2,
+      "avg_accuracy": 86.0,
+      "avg_time_per_q_sec": 107.0,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 3,
+      "avg_accuracy": 9.5,
+      "avg_time_per_q_sec": 88.0,
+      "skip_rate": 0.3733,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Physical Chemistry": {
+      "attempts": 3,
+      "avg_accuracy": 9.5,
+      "avg_time_per_q_sec": 88.0,
+      "skip_rate": 0.3733,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Electrostatics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 103.0,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Rotational Mechanics": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 116.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 4,
+      "avg_accuracy": 86.0,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 3,
+      "avg_accuracy": 9.5,
+      "completion_rate": 1.0
+    }
+  }
+}

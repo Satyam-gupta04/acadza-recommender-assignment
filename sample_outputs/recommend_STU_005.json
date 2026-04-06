@@ -1,0 +1,279 @@
+{
+  "student_id": "STU_005",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 34.33,
+  "overall_trend": "declining",
+  "focus_chapters": [
+    "Rotational Mechanics",
+    "Kinematics",
+    "Heat Transfer",
+    "Calculus",
+    "Organic Chemistry"
+  ],
+  "total_steps": 14,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Accuracy of 20.0% in Rotational Mechanics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Rotational Mechanics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Rotational Mechanics.",
+      "message_to_student": "Time to build a strong mental model of Rotational Mechanics. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Rotational Mechanics.",
+      "message_to_student": "Here's a focused easy assignment on Rotational Mechanics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "practiceAssignment",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Accuracy is 34.33% in Kinematics. Focused easy assignment to solidify basics.",
+      "message_to_student": "Here's a focused easy assignment on Kinematics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 5,
+      "dost_type": "revision",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {
+        "alloted_days": 3,
+        "strategy": 1,
+        "daily_time_minutes": 60
+      },
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Declining trend in Kinematics. Multi-day revision plan to consolidate learning.",
+      "message_to_student": "Let's do a structured Kinematics revision over the next few days to consolidate your learning."
+    },
+    {
+      "step": 6,
+      "dost_type": "formula",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Accuracy of 63.0% in Heat Transfer indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Heat Transfer formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 7,
+      "dost_type": "concept",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Heat Transfer.",
+      "message_to_student": "Time to build a strong mental model of Heat Transfer. Theory now saves time later."
+    },
+    {
+      "step": 8,
+      "dost_type": "practiceAssignment",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Heat Transfer.",
+      "message_to_student": "Here's a focused easy assignment on Heat Transfer \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 9,
+      "dost_type": "formula",
+      "chapter": "Calculus",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "3e5233f726daca34a615a238",
+        "5cc15a45451d99e95346080e",
+        "8da85281cca1885e2f6c5f34",
+        "17490a39ef0a6668f40c1851",
+        "e139096a6698ae384583036b"
+      ],
+      "reasoning": "Accuracy of 0% in Calculus indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Calculus formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 10,
+      "dost_type": "concept",
+      "chapter": "Calculus",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "3e5233f726daca34a615a238",
+        "5cc15a45451d99e95346080e",
+        "8da85281cca1885e2f6c5f34",
+        "17490a39ef0a6668f40c1851",
+        "e139096a6698ae384583036b"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Calculus.",
+      "message_to_student": "Time to build a strong mental model of Calculus. Theory now saves time later."
+    },
+    {
+      "step": 11,
+      "dost_type": "practiceAssignment",
+      "chapter": "Calculus",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3e5233f726daca34a615a238",
+        "5cc15a45451d99e95346080e",
+        "8da85281cca1885e2f6c5f34",
+        "17490a39ef0a6668f40c1851",
+        "e139096a6698ae384583036b"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Calculus.",
+      "message_to_student": "Here's a focused easy assignment on Calculus \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 12,
+      "dost_type": "formula",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Accuracy of 0% in Organic Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Organic Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 13,
+      "dost_type": "concept",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Organic Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Organic Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 14,
+      "dost_type": "practiceAssignment",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Organic Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Organic Chemistry \u2014 no timer, just accuracy."
+    }
+  ]
+}

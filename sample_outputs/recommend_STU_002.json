@@ -1,0 +1,291 @@
+{
+  "student_id": "STU_002",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 19.43,
+  "overall_trend": "declining",
+  "focus_chapters": [
+    "Thermodynamics",
+    "Laws of Motion",
+    "Chemical Bonding",
+    "Algebra",
+    "Organic Chemistry"
+  ],
+  "total_steps": 15,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Accuracy of 22.9% in Thermodynamics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Thermodynamics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Thermodynamics.",
+      "message_to_student": "Time to build a strong mental model of Thermodynamics. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Thermodynamics.",
+      "message_to_student": "Here's a focused easy assignment on Thermodynamics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "Accuracy of 22.9% in Laws of Motion indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Laws of Motion formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Laws of Motion.",
+      "message_to_student": "Time to build a strong mental model of Laws of Motion. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Laws of Motion.",
+      "message_to_student": "Here's a focused easy assignment on Laws of Motion \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "formula",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "Accuracy of 0% in Chemical Bonding indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Chemical Bonding formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 8,
+      "dost_type": "concept",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Chemical Bonding.",
+      "message_to_student": "Time to build a strong mental model of Chemical Bonding. Theory now saves time later."
+    },
+    {
+      "step": 9,
+      "dost_type": "practiceAssignment",
+      "chapter": "Chemical Bonding",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "37da0583c701f4b275f2a11b",
+        "1ced5dfcbc3f75e2190a832a",
+        "d331045abe82ba53cce8cfd5",
+        "5a3bfd9d030c411685984196",
+        "df5543cacd78ca9e44d9a666"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Chemical Bonding.",
+      "message_to_student": "Here's a focused easy assignment on Chemical Bonding \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 10,
+      "dost_type": "formula",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Accuracy of 0% in Algebra indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Algebra formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 11,
+      "dost_type": "concept",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Algebra.",
+      "message_to_student": "Time to build a strong mental model of Algebra. Theory now saves time later."
+    },
+    {
+      "step": 12,
+      "dost_type": "practiceAssignment",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Algebra.",
+      "message_to_student": "Here's a focused easy assignment on Algebra \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 13,
+      "dost_type": "formula",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Accuracy of 0% in Organic Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Organic Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 14,
+      "dost_type": "concept",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Organic Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Organic Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 15,
+      "dost_type": "practiceAssignment",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Organic Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Organic Chemistry \u2014 no timer, just accuracy."
+    }
+  ]
+}

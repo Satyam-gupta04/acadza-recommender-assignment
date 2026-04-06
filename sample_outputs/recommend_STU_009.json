@@ -1,0 +1,247 @@
+{
+  "student_id": "STU_009",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 41.67,
+  "overall_trend": "stable",
+  "focus_chapters": [
+    "Kinematics",
+    "Heat Transfer",
+    "Optics",
+    "Probability",
+    "Rotational Mechanics"
+  ],
+  "total_steps": 12,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "practiceAssignment",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Accuracy is 40.0% in Kinematics. Focused easy assignment to solidify basics.",
+      "message_to_student": "Here's a focused easy assignment on Kinematics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 2,
+      "dost_type": "practiceAssignment",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Accuracy is 42.5% in Heat Transfer. Focused easy assignment to solidify basics.",
+      "message_to_student": "Here's a focused easy assignment on Heat Transfer \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 3,
+      "dost_type": "revision",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {
+        "alloted_days": 3,
+        "strategy": 1,
+        "daily_time_minutes": 60
+      },
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Declining trend in Heat Transfer. Multi-day revision plan to consolidate learning.",
+      "message_to_student": "Let's do a structured Heat Transfer revision over the next few days to consolidate your learning."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "Accuracy of 40.0% in Optics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Optics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Optics.",
+      "message_to_student": "Time to build a strong mental model of Optics. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Optics.",
+      "message_to_student": "Here's a focused easy assignment on Optics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "formula",
+      "chapter": "Probability",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "9bd07633b7e681634ff5511b",
+        "ae7dc1cac13ee17c1c169ec9",
+        "81b7206f2e1bdb1812926337",
+        "f78db11fb3f248e227f291a0",
+        "ea3e59c23caf1264044e9ce6"
+      ],
+      "reasoning": "Accuracy of 0% in Probability indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Probability formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 8,
+      "dost_type": "concept",
+      "chapter": "Probability",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "9bd07633b7e681634ff5511b",
+        "ae7dc1cac13ee17c1c169ec9",
+        "81b7206f2e1bdb1812926337",
+        "f78db11fb3f248e227f291a0",
+        "ea3e59c23caf1264044e9ce6"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Probability.",
+      "message_to_student": "Time to build a strong mental model of Probability. Theory now saves time later."
+    },
+    {
+      "step": 9,
+      "dost_type": "practiceAssignment",
+      "chapter": "Probability",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "9bd07633b7e681634ff5511b",
+        "ae7dc1cac13ee17c1c169ec9",
+        "81b7206f2e1bdb1812926337",
+        "f78db11fb3f248e227f291a0",
+        "ea3e59c23caf1264044e9ce6"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Probability.",
+      "message_to_student": "Here's a focused easy assignment on Probability \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 10,
+      "dost_type": "formula",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Accuracy of 45.0% in Rotational Mechanics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Rotational Mechanics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 11,
+      "dost_type": "concept",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Rotational Mechanics.",
+      "message_to_student": "Time to build a strong mental model of Rotational Mechanics. Theory now saves time later."
+    },
+    {
+      "step": 12,
+      "dost_type": "practiceAssignment",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Rotational Mechanics.",
+      "message_to_student": "Here's a focused easy assignment on Rotational Mechanics \u2014 no timer, just accuracy."
+    }
+  ]
+}

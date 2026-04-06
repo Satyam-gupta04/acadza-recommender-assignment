@@ -1,0 +1,150 @@
+{
+  "student_id": "STU_002",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 19.43,
+  "overall_avg_time_sec": 63.1,
+  "overall_trend": "declining",
+  "strengths": [],
+  "weaknesses": [
+    "Thermodynamics",
+    "Laws of Motion"
+  ],
+  "chapters_need_data": [
+    "Chemical Bonding",
+    "Algebra",
+    "Organic Chemistry",
+    "Heat Transfer",
+    "Rotational Mechanics",
+    "Calculus"
+  ],
+  "behavioral_flags": [],
+  "chapter_breakdown": {
+    "Thermodynamics": {
+      "attempts": 2,
+      "avg_accuracy": 22.9,
+      "avg_time_per_q_sec": 61.0,
+      "skip_rate": 0.0167,
+      "completion_rate": 1.0,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Laws of Motion": {
+      "attempts": 2,
+      "avg_accuracy": 22.9,
+      "avg_time_per_q_sec": 61.0,
+      "skip_rate": 0.0167,
+      "completion_rate": 1.0,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Physical Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 67.5,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Chemical Bonding": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 68.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Coordinate Geometry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 61.0,
+      "skip_rate": 0.0364,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Algebra": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 52.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 67.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 1,
+      "avg_accuracy": 12.5,
+      "avg_time_per_q_sec": 63.0,
+      "skip_rate": 0.0333,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Rotational Mechanics": {
+      "attempts": 1,
+      "avg_accuracy": 12.5,
+      "avg_time_per_q_sec": 63.0,
+      "skip_rate": 0.0333,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Calculus": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 70.0,
+      "skip_rate": 0.0333,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 19.43,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

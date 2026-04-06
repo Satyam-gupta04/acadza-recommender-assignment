@@ -1,0 +1,259 @@
+{
+  "student_id": "STU_004",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 41.33,
+  "overall_trend": "improving",
+  "focus_chapters": [
+    "Heat Transfer",
+    "Laws of Motion",
+    "Electrostatics",
+    "Algebra",
+    "Thermodynamics"
+  ],
+  "total_steps": 13,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Accuracy of 19.0% in Heat Transfer indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Heat Transfer formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Heat Transfer.",
+      "message_to_student": "Time to build a strong mental model of Heat Transfer. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Heat Transfer",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "6e8b5359309cc6273931bdb2",
+        "97706ca828bca0385813dbad",
+        "af9f0ba3d90f871f5c471360",
+        "4f7fd633dbdde131ca3766e4",
+        "fa6bad17408d946a7c7fa8ff"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Heat Transfer.",
+      "message_to_student": "Here's a focused easy assignment on Heat Transfer \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "Accuracy of 19.0% in Laws of Motion indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Laws of Motion formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Laws of Motion.",
+      "message_to_student": "Time to build a strong mental model of Laws of Motion. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Laws of Motion",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "931a4c4555e1db7e9e779f6b",
+        "bf3eea29130a35755ade7c55",
+        "fdfdef5207918795ef338b1e",
+        "dc0668235ba6e38facc3bbe5",
+        "853040b7a05814d32feb3e71"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Laws of Motion.",
+      "message_to_student": "Here's a focused easy assignment on Laws of Motion \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "practiceAssignment",
+      "chapter": "Electrostatics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "53964b50af03b971722f244f",
+        "2545a102186d0f99f7c9e215",
+        "80270815fe85df2fbdaa35ad",
+        "511210d472406eb1ff00d008",
+        "71ce761497aa7947d9815df1"
+      ],
+      "reasoning": "Accuracy is 33.5% in Electrostatics. Focused easy assignment to solidify basics.",
+      "message_to_student": "Here's a focused easy assignment on Electrostatics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 8,
+      "dost_type": "formula",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Accuracy of 0% in Algebra indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Algebra formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 9,
+      "dost_type": "concept",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Algebra.",
+      "message_to_student": "Time to build a strong mental model of Algebra. Theory now saves time later."
+    },
+    {
+      "step": 10,
+      "dost_type": "practiceAssignment",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Algebra.",
+      "message_to_student": "Here's a focused easy assignment on Algebra \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 11,
+      "dost_type": "formula",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Accuracy of 48.0% in Thermodynamics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Thermodynamics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 12,
+      "dost_type": "concept",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Thermodynamics.",
+      "message_to_student": "Time to build a strong mental model of Thermodynamics. Theory now saves time later."
+    },
+    {
+      "step": 13,
+      "dost_type": "practiceAssignment",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Thermodynamics.",
+      "message_to_student": "Here's a focused easy assignment on Thermodynamics \u2014 no timer, just accuracy."
+    }
+  ]
+}

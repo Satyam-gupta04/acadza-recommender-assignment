@@ -1,0 +1,179 @@
+{
+  "student_id": "STU_006",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 35.0,
+  "overall_trend": "declining",
+  "focus_chapters": [
+    "Organic Chemistry",
+    "Physical Chemistry",
+    "Rotational Mechanics"
+  ],
+  "total_steps": 9,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Accuracy of 9.5% in Organic Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Organic Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Organic Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Organic Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Organic Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Organic Chemistry \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "Accuracy of 9.5% in Physical Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Physical Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Physical Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Physical Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Physical Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "d3b6e9e8325916a427bc1985",
+        "876ec085d329a388ecf7aee0",
+        "cdfc016b0a60077b943c9521",
+        "a10443b2bc3a9a45dfa5b75c",
+        "b76aab96f03be771ac3c890b"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Physical Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Physical Chemistry \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "formula",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Accuracy of 0% in Rotational Mechanics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Rotational Mechanics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 8,
+      "dost_type": "concept",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Rotational Mechanics.",
+      "message_to_student": "Time to build a strong mental model of Rotational Mechanics. Theory now saves time later."
+    },
+    {
+      "step": 9,
+      "dost_type": "practiceAssignment",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Rotational Mechanics.",
+      "message_to_student": "Here's a focused easy assignment on Rotational Mechanics \u2014 no timer, just accuracy."
+    }
+  ]
+}

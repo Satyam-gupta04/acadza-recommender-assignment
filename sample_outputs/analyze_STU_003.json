@@ -1,0 +1,154 @@
+{
+  "student_id": "STU_003",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 42.49,
+  "overall_avg_time_sec": 105.3,
+  "overall_trend": "stable",
+  "strengths": [],
+  "weaknesses": [
+    "Kinematics",
+    "Electrostatics"
+  ],
+  "chapters_need_data": [
+    "Rotational Mechanics",
+    "Coordinate Geometry",
+    "Algebra",
+    "Organic Chemistry",
+    "Chemical Bonding",
+    "Calculus",
+    "Probability",
+    "Optics"
+  ],
+  "behavioral_flags": [
+    "high skip rate in: Rotational Mechanics, Kinematics, Coordinate Geometry, Algebra, Electrostatics, Organic Chemistry, Chemical Bonding, Calculus, Probability, Optics"
+  ],
+  "chapter_breakdown": {
+    "Rotational Mechanics": {
+      "attempts": 1,
+      "avg_accuracy": 40.83,
+      "avg_time_per_q_sec": 95.0,
+      "skip_rate": 0.3,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Kinematics": {
+      "attempts": 2,
+      "avg_accuracy": 40.83,
+      "avg_time_per_q_sec": 107.5,
+      "skip_rate": 0.3333,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Coordinate Geometry": {
+      "attempts": 1,
+      "avg_accuracy": 43.3,
+      "avg_time_per_q_sec": 104.0,
+      "skip_rate": 0.3667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Algebra": {
+      "attempts": 1,
+      "avg_accuracy": 43.3,
+      "avg_time_per_q_sec": 104.0,
+      "skip_rate": 0.3667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Electrostatics": {
+      "attempts": 2,
+      "avg_accuracy": 43.33,
+      "avg_time_per_q_sec": 113.0,
+      "skip_rate": 0.3833,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 108.0,
+      "skip_rate": 0.2667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Chemical Bonding": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 108.0,
+      "skip_rate": 0.2667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Calculus": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 99.0,
+      "skip_rate": 0.3667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Probability": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 99.0,
+      "skip_rate": 0.3667,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Optics": {
+      "attempts": 1,
+      "avg_accuracy": 43.33,
+      "avg_time_per_q_sec": 106.0,
+      "skip_rate": 0.4,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 42.08,
+      "completion_rate": 1.0
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": 43.3,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

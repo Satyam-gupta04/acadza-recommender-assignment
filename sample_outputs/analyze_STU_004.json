@@ -1,0 +1,183 @@
+{
+  "student_id": "STU_004",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 41.33,
+  "overall_avg_time_sec": 111.6,
+  "overall_trend": "improving",
+  "strengths": [],
+  "weaknesses": [
+    "Heat Transfer",
+    "Laws of Motion",
+    "Electrostatics"
+  ],
+  "chapters_need_data": [
+    "Algebra",
+    "Thermodynamics",
+    "Kinematics",
+    "Coordinate Geometry",
+    "Optics"
+  ],
+  "behavioral_flags": [],
+  "chapter_breakdown": {
+    "Electrostatics": {
+      "attempts": 2,
+      "avg_accuracy": 33.5,
+      "avg_time_per_q_sec": 105.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "improving",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 2,
+      "avg_accuracy": 19.0,
+      "avg_time_per_q_sec": 108.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Laws of Motion": {
+      "attempts": 2,
+      "avg_accuracy": 19.0,
+      "avg_time_per_q_sec": 108.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": 57.0,
+      "avg_time_per_q_sec": 105.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Physical Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": 57.0,
+      "avg_time_per_q_sec": 105.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Chemical Bonding": {
+      "attempts": 2,
+      "avg_accuracy": 57.0,
+      "avg_time_per_q_sec": 105.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Probability": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 124.5,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Algebra": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 120.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Calculus": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 124.5,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Thermodynamics": {
+      "attempts": 1,
+      "avg_accuracy": 48.0,
+      "avg_time_per_q_sec": 106.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Kinematics": {
+      "attempts": 1,
+      "avg_accuracy": 48.0,
+      "avg_time_per_q_sec": 106.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Coordinate Geometry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 129.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Optics": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 112.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 33.5,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": 57.0,
+      "completion_rate": 1.0
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "student_id": "STU_010",
+  "sessions_analyzed": 7,
+  "overall_accuracy": 75.56,
+  "overall_avg_time_sec": 90.3,
+  "overall_trend": "declining",
+  "strengths": [
+    "Optics",
+    "Heat Transfer"
+  ],
+  "weaknesses": [],
+  "chapters_need_data": [
+    "Chemical Bonding",
+    "Probability",
+    "Rotational Mechanics",
+    "Electrostatics",
+    "Physical Chemistry",
+    "Calculus"
+  ],
+  "behavioral_flags": [],
+  "chapter_breakdown": {
+    "Optics": {
+      "attempts": 2,
+      "avg_accuracy": 80.84,
+      "avg_time_per_q_sec": 91.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 2,
+      "avg_accuracy": 80.84,
+      "avg_time_per_q_sec": 91.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Chemical Bonding": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 88.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 88.5,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Probability": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 79.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Coordinate Geometry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 89.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Rotational Mechanics": {
+      "attempts": 1,
+      "avg_accuracy": 65.0,
+      "avg_time_per_q_sec": 95.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Electrostatics": {
+      "attempts": 1,
+      "avg_accuracy": 65.0,
+      "avg_time_per_q_sec": 95.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Physical Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 89.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Calculus": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 99.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 75.56,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

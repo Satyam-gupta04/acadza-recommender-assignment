@@ -1,0 +1,130 @@
+{
+  "student_id": "STU_005",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 34.33,
+  "overall_avg_time_sec": 116.7,
+  "overall_trend": "declining",
+  "strengths": [],
+  "weaknesses": [
+    "Rotational Mechanics",
+    "Kinematics"
+  ],
+  "chapters_need_data": [
+    "Heat Transfer",
+    "Calculus",
+    "Organic Chemistry",
+    "Chemical Bonding",
+    "Probability"
+  ],
+  "behavioral_flags": [
+    "high abort rate",
+    "high skip rate in: Algebra, Rotational Mechanics, Probability"
+  ],
+  "chapter_breakdown": {
+    "Kinematics": {
+      "attempts": 3,
+      "avg_accuracy": 34.33,
+      "avg_time_per_q_sec": 118.3,
+      "skip_rate": 0.2133,
+      "completion_rate": 0.6667,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 1,
+      "avg_accuracy": 63.0,
+      "avg_time_per_q_sec": 122.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Algebra": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 121.5,
+      "skip_rate": 0.3,
+      "completion_rate": 0.5,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Calculus": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 129.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Rotational Mechanics": {
+      "attempts": 2,
+      "avg_accuracy": 20.0,
+      "avg_time_per_q_sec": 116.5,
+      "skip_rate": 0.3,
+      "completion_rate": 0.5,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 102.0,
+      "skip_rate": 0.08,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Chemical Bonding": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 102.0,
+      "skip_rate": 0.08,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Probability": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 114.0,
+      "skip_rate": 0.56,
+      "completion_rate": 0.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 34.33,
+      "completion_rate": 0.6667
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 0.5
+    },
+    "Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

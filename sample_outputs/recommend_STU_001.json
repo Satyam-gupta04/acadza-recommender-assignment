@@ -1,0 +1,259 @@
+{
+  "student_id": "STU_001",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 31.27,
+  "overall_trend": "declining",
+  "focus_chapters": [
+    "Kinematics",
+    "Thermodynamics",
+    "Electrostatics",
+    "Optics",
+    "Organic Chemistry"
+  ],
+  "total_steps": 13,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "formula",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Accuracy of 14.0% in Kinematics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Kinematics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 2,
+      "dost_type": "concept",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Kinematics.",
+      "message_to_student": "Time to build a strong mental model of Kinematics. Theory now saves time later."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Kinematics.",
+      "message_to_student": "Here's a focused easy assignment on Kinematics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "formula",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Accuracy of 26.5% in Thermodynamics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Thermodynamics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 5,
+      "dost_type": "concept",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Thermodynamics.",
+      "message_to_student": "Time to build a strong mental model of Thermodynamics. Theory now saves time later."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Thermodynamics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3209eb83425ded302b2ac09d",
+        "a880627df7ffe0297c79bfbd",
+        "03cd10296eab17eafbe3370a",
+        "df3dbe4d58fed8a728e7eca0",
+        "575ec87a171ac826a6fce484"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Thermodynamics.",
+      "message_to_student": "Here's a focused easy assignment on Thermodynamics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "practiceAssignment",
+      "chapter": "Electrostatics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "53964b50af03b971722f244f",
+        "2545a102186d0f99f7c9e215",
+        "80270815fe85df2fbdaa35ad",
+        "511210d472406eb1ff00d008",
+        "71ce761497aa7947d9815df1"
+      ],
+      "reasoning": "Accuracy is 39.0% in Electrostatics. Focused easy assignment to solidify basics.",
+      "message_to_student": "Here's a focused easy assignment on Electrostatics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 8,
+      "dost_type": "formula",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "Accuracy of 0% in Optics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Optics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 9,
+      "dost_type": "concept",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Optics.",
+      "message_to_student": "Time to build a strong mental model of Optics. Theory now saves time later."
+    },
+    {
+      "step": 10,
+      "dost_type": "practiceAssignment",
+      "chapter": "Optics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "93ccb49192be8f6688437717",
+        "2c1d0e2adcd93c0a5eb2d37d",
+        "e2a8a3c0ed16bfe16849ef30",
+        "b673bd4755d05ad7853c1f76",
+        "e5e2ab29955b73647f0bbe42"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Optics.",
+      "message_to_student": "Here's a focused easy assignment on Optics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 11,
+      "dost_type": "formula",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Accuracy of 40.8% in Organic Chemistry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Organic Chemistry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 12,
+      "dost_type": "concept",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {},
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Organic Chemistry.",
+      "message_to_student": "Time to build a strong mental model of Organic Chemistry. Theory now saves time later."
+    },
+    {
+      "step": 13,
+      "dost_type": "practiceAssignment",
+      "chapter": "Organic Chemistry",
+      "subject": "Chemistry",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "3f485a27b79dab89e3f12f63",
+        "8c037ce716e36fc9a5138f96",
+        "be60cb481fe9f65bae8524e9",
+        "6455b37da3fff65d07145414",
+        "dcf0cd5b6588e4179fdf128c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Organic Chemistry.",
+      "message_to_student": "Here's a focused easy assignment on Organic Chemistry \u2014 no timer, just accuracy."
+    }
+  ]
+}

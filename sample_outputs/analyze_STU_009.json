@@ -1,0 +1,139 @@
+{
+  "student_id": "STU_009",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 41.67,
+  "overall_avg_time_sec": 123.8,
+  "overall_trend": "stable",
+  "strengths": [],
+  "weaknesses": [
+    "Kinematics",
+    "Heat Transfer"
+  ],
+  "chapters_need_data": [
+    "Optics",
+    "Probability",
+    "Rotational Mechanics",
+    "Physical Chemistry",
+    "Organic Chemistry",
+    "Algebra"
+  ],
+  "behavioral_flags": [],
+  "chapter_breakdown": {
+    "Optics": {
+      "attempts": 1,
+      "avg_accuracy": 40.0,
+      "avg_time_per_q_sec": 129.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Kinematics": {
+      "attempts": 2,
+      "avg_accuracy": 40.0,
+      "avg_time_per_q_sec": 126.5,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Probability": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 128.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Calculus": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 127.0,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    },
+    "Heat Transfer": {
+      "attempts": 2,
+      "avg_accuracy": 42.5,
+      "avg_time_per_q_sec": 119.5,
+      "skip_rate": 0.02,
+      "completion_rate": 1.0,
+      "trend": "declining",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Rotational Mechanics": {
+      "attempts": 1,
+      "avg_accuracy": 45.0,
+      "avg_time_per_q_sec": 115.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Physics"
+      ]
+    },
+    "Physical Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 121.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Organic Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 121.0,
+      "skip_rate": 0.04,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Chemistry"
+      ]
+    },
+    "Algebra": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "avg_time_per_q_sec": 126.0,
+      "skip_rate": 0.0,
+      "completion_rate": 1.0,
+      "trend": "stable",
+      "subjects": [
+        "Mathematics"
+      ]
+    }
+  },
+  "subject_summary": {
+    "Physics": {
+      "attempts": 3,
+      "avg_accuracy": 41.67,
+      "completion_rate": 1.0
+    },
+    "Mathematics": {
+      "attempts": 2,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    },
+    "Chemistry": {
+      "attempts": 1,
+      "avg_accuracy": null,
+      "completion_rate": 1.0
+    }
+  }
+}

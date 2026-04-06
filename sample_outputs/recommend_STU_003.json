@@ -1,0 +1,284 @@
+{
+  "student_id": "STU_003",
+  "sessions_analyzed": 6,
+  "overall_accuracy": 42.49,
+  "overall_trend": "stable",
+  "focus_chapters": [
+    "Kinematics",
+    "Electrostatics",
+    "Rotational Mechanics",
+    "Coordinate Geometry",
+    "Algebra"
+  ],
+  "total_steps": 15,
+  "plan": [
+    {
+      "step": 1,
+      "dost_type": "concept",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "High skip rate (33%) in Kinematics suggests uncertainty. Review theory before practising.",
+      "message_to_student": "Time to build a strong mental model of Kinematics. Theory now saves time later."
+    },
+    {
+      "step": 2,
+      "dost_type": "pickingPower",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "97b7684319e1b429ad564b85"
+      ],
+      "reasoning": "Practice MCQ elimination in Kinematics to reduce blind skipping.",
+      "message_to_student": "Let's sharpen your elimination skills on Kinematics MCQs \u2014 stop guessing, start eliminating."
+    },
+    {
+      "step": 3,
+      "dost_type": "practiceAssignment",
+      "chapter": "Kinematics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "99ed5ebe1bd812cb504e1427",
+        "9ef4e863a5e850a965cda2c3",
+        "2b73a41ba5ef542e196161a9",
+        "4f309ffea518f32cf2144927",
+        "310275dff6c15c0c8e9df469"
+      ],
+      "reasoning": "Build confidence with untimed easy problems in Kinematics.",
+      "message_to_student": "Here's a focused easy assignment on Kinematics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 4,
+      "dost_type": "concept",
+      "chapter": "Electrostatics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "53964b50af03b971722f244f",
+        "2545a102186d0f99f7c9e215",
+        "80270815fe85df2fbdaa35ad",
+        "511210d472406eb1ff00d008",
+        "71ce761497aa7947d9815df1"
+      ],
+      "reasoning": "High skip rate (38%) in Electrostatics suggests uncertainty. Review theory before practising.",
+      "message_to_student": "Time to build a strong mental model of Electrostatics. Theory now saves time later."
+    },
+    {
+      "step": 5,
+      "dost_type": "pickingPower",
+      "chapter": "Electrostatics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "5c54898f425d8d9f2b87f6e3"
+      ],
+      "reasoning": "Practice MCQ elimination in Electrostatics to reduce blind skipping.",
+      "message_to_student": "Let's sharpen your elimination skills on Electrostatics MCQs \u2014 stop guessing, start eliminating."
+    },
+    {
+      "step": 6,
+      "dost_type": "practiceAssignment",
+      "chapter": "Electrostatics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "53964b50af03b971722f244f",
+        "2545a102186d0f99f7c9e215",
+        "80270815fe85df2fbdaa35ad",
+        "511210d472406eb1ff00d008",
+        "71ce761497aa7947d9815df1"
+      ],
+      "reasoning": "Build confidence with untimed easy problems in Electrostatics.",
+      "message_to_student": "Here's a focused easy assignment on Electrostatics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 7,
+      "dost_type": "formula",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Accuracy of 40.83% in Rotational Mechanics indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Rotational Mechanics formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 8,
+      "dost_type": "concept",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {},
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Rotational Mechanics.",
+      "message_to_student": "Time to build a strong mental model of Rotational Mechanics. Theory now saves time later."
+    },
+    {
+      "step": 9,
+      "dost_type": "practiceAssignment",
+      "chapter": "Rotational Mechanics",
+      "subject": "Physics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "bd39f917c10696489a30fd54",
+        "81d06bd2aa399dac946dc59c",
+        "4a37935b4cd4cd5f55f945ae",
+        "a4e2fe981b29ee11b922ce1e",
+        "c9a7a5236bb4734865425fee"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Rotational Mechanics.",
+      "message_to_student": "Here's a focused easy assignment on Rotational Mechanics \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 10,
+      "dost_type": "formula",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "Accuracy of 43.3% in Coordinate Geometry indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Coordinate Geometry formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 11,
+      "dost_type": "concept",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Coordinate Geometry.",
+      "message_to_student": "Time to build a strong mental model of Coordinate Geometry. Theory now saves time later."
+    },
+    {
+      "step": 12,
+      "dost_type": "practiceAssignment",
+      "chapter": "Coordinate Geometry",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "0c50b7a2c6f49ada33214516",
+        "97529ae140f13c12dc5eb9a6",
+        "b9951981f51909f242884888",
+        "9c12ba2e9651c69c3bf2e641",
+        "3b162e0f46af9a43461ec309"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Coordinate Geometry.",
+      "message_to_student": "Here's a focused easy assignment on Coordinate Geometry \u2014 no timer, just accuracy."
+    },
+    {
+      "step": 13,
+      "dost_type": "formula",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Accuracy of 43.3% in Algebra indicates weak foundation. Start with formula revision before attempting problems.",
+      "message_to_student": "Let's lock in your Algebra formulas first \u2014 this makes everything easier."
+    },
+    {
+      "step": 14,
+      "dost_type": "concept",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {},
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "After formula review, strengthen conceptual understanding of Algebra.",
+      "message_to_student": "Time to build a strong mental model of Algebra. Theory now saves time later."
+    },
+    {
+      "step": 15,
+      "dost_type": "practiceAssignment",
+      "chapter": "Algebra",
+      "subject": "Mathematics",
+      "params": {
+        "difficulty": "easy",
+        "type_split": {
+          "scq": 20,
+          "mcq": 10,
+          "integer": 5
+        }
+      },
+      "question_ids": [
+        "0020d33eb7986102163324c5",
+        "1ce27d9c44a2f1c82cd44f6f",
+        "70b2f4fb5cff45671d08d766",
+        "bd49440204fd424ded5edecb",
+        "75d3bed355ca5ebaabdda76c"
+      ],
+      "reasoning": "Reinforce concepts with easy practice problems in Algebra.",
+      "message_to_student": "Here's a focused easy assignment on Algebra \u2014 no timer, just accuracy."
+    }
+  ]
+}
